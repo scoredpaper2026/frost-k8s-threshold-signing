@@ -264,7 +264,7 @@ Run this once. After first-time setup, use Quick Start ([macOS](#5-quick-start--
 ### Step 1: Clone and Install Dependencies
 
 ```bash
-git clone https://github.com/spacepaper2026/Frost-k8s-threshold-signing.git
+https://github.com/researchpaperepoforartifact/Frost-k8s-threshold-signing
 cd frost-k8s-threshold-signing
 go mod tidy
 ```
