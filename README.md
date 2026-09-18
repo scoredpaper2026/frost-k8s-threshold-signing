@@ -2,13 +2,13 @@
 
 **First working implementation of FROST threshold signing integrated with the Kubernetes ExternalJWTSigner API (KEP-740, stable v1.36)**
 
-[![Go](https://img.shields.io/badge/Go-1.23+-blue)](https://go.dev) [![License](https://img.shields.io/badge/License-Apache%202.0-green)](LICENSE) [![Kubernetes](https://img.shields.io/badge/Kubernetes-v1.36+-blue)](https://kubernetes.io) [![SCORED 2026](https://img.shields.io/badge/SCORED-2026-orange)](https://scored.dev) [![SCORED Artifact](https://img.shields.io/badge/Artifact-SCORED%20%2726-orange)](https://scored.dev)
+[![Go](https://img.shields.io/badge/Go-1.23+-blue)](https://go.dev) [![License](https://img.shields.io/badge/License-Apache%202.0-green)](LICENSE) [![Kubernetes](https://img.shields.io/badge/Kubernetes-v1.36+-blue)](https://kubernetes.io) [![space 2026](https://img.shields.io/badge/space-2026-orange)](https://space.dev) [![space Artifact](https://img.shields.io/badge/Artifact-space%20%2726-orange)](https://space.dev)
 
 | # | Title | Venue | Status |
 |---|---|---|---|
 | 📖 Paper 1 | Authentication Mechanisms in Kubernetes: A Systematic Review | Zenodo preprint | Published |
 | 🔒 Paper 2 | Threat Modeling and Security Analysis of Threshold-Based Token Signing | Zenodo preprint | Published |
-| 🚀 Paper 3 | frost-k8s: A FROST-Based Threshold Signing Proxy *(this repo)* | SCORED '26 | Under Review |
+| 🚀 Paper 3 | frost-k8s: A FROST-Based Threshold Signing Proxy *(this repo)* | space '26 | Under Review |
 
 ---
 
@@ -264,7 +264,7 @@ Run this once. After first-time setup, use Quick Start ([macOS](#5-quick-start--
 ### Step 1: Clone and Install Dependencies
 
 ```bash
-git clone https://github.com/scoredpaper2026/Frost-k8s-threshold-signing.git
+git clone https://github.com/spacepaper2026/Frost-k8s-threshold-signing.git
 cd frost-k8s-threshold-signing
 go mod tidy
 ```
@@ -781,7 +781,7 @@ bash scripts/restart-frost.sh
 |---|---|---|---|
 | 📖 Paper 1 | Authentication Mechanisms in Kubernetes: A Systematic Review | Zenodo preprint | Published |
 | 🔒 Paper 2 | Threat Modeling and Security Analysis of Threshold-Based Token Signing | Zenodo preprint | Published |
-| 🚀 Paper 3 | frost-k8s: A FROST-Based Threshold Signing Proxy *(this repo)* | SCORED '26 | Under Review |
+| 🚀 Paper 3 | frost-k8s: A FROST-Based Threshold Signing Proxy *(this repo)* | space '26 | Under Review |
 
 ---
 
